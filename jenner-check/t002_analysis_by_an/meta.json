@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_analysis_by_an",
+  "source_file": "STAT660-01_f18-team-3_project1_data_analysis_by_AN.sas",
+  "source_blob_sha": "e360fe14bd1e540f808cf384f20a189d8f0370dc",
+  "source_commit": "7ab8ff942afc26c7073b7a262ccfa7fd162b8ad9",
+  "tier": "real_data",
+  "notes": "GDP & literacy analysis: PROC PRINT (OBS=20 top GDP), PROC CORR PEARSON/SPEARMAN on net_migration vs GDP, PROC MEANS five-number summary, PROC FREQ on Literacy. Data prep inlined via DATALINES."
+}

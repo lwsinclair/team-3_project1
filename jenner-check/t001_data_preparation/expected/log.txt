@@ -1,0 +1,50 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT deathrate_bins defined (4 ranges).
+NOTE: FORMAT Net_Migration_bins defined (4 ranges).
+NOTE: FORMAT Literacy_bin defined (3 ranges).
+NOTE: DATA cotw_raw
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote cotw_raw (100 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=cotw_raw
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 100 rows from cotw_raw.
+NOTE: Wrote _null_ (100 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA COTW_analytic_file
+
+
+NOTE: Read 100 rows from cotw_raw.
+NOTE: Wrote COTW_analytic_file (100 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset COTW_analytic_file_temp_mp has 101 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=COTW_analytic_file_temp_mp
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 101 rows from COTW_analytic_file_temp_mp.
+NOTE: Wrote COTW_analytic_file_temp_mp (100 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset COTW_analytic_file_temp has 101 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=COTW_analytic_file_temp
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 101 rows from COTW_analytic_file_temp.
+NOTE: Wrote COTW_analytic_file_temp (100 rows, 5 columns).
+NOTE: PROC SORT statement used.

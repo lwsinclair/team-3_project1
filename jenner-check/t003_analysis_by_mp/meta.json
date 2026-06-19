@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_analysis_by_mp",
+  "source_file": "STAT660-01_f18-team-3_project1_data_analysis_by_MP.sas",
+  "source_blob_sha": "62447a948bccaa393116b3695bc54edf2e3a7081",
+  "source_commit": "7ab8ff942afc26c7073b7a262ccfa7fd162b8ad9",
+  "tier": "real_data",
+  "notes": "Net-migration analysis: PROC PRINT top-20 mean net migration, PROC CORR PEARSON/SPEARMAN net_migration vs deathrate, PROC MEANS quantiles, PROC FREQ crosstab deathrate*Net_Migration. Data prep inlined via DATALINES."
+}

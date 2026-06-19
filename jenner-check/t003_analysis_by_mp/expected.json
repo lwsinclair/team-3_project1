@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-19T05:37:58Z",
+  "_captured_run_id": "r_019ede62ecd172b0a1d6647d34323e37",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC FORMAT library=WORK",
+    "NOTE: Read 100 rows from DATALINES.",
+    "NOTE: Wrote cotw_raw (100 rows, 8 columns).",
+    "NOTE: PROC SORT data=cotw_raw"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

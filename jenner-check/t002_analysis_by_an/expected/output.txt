@@ -1,0 +1,142 @@
+                   Research Question: What are the top 20 countries with the highest values of GDP ?                    
+Rationale: This should help identify contries with the highest GDP - GDP represents the health of a country's economy. It also represents the standard of living of the country.
+
+
+       COUNTRY    GDP
+--------------  -----
+Bermuda         36000
+Cayman Islands  35000
+Denmark         31100
+Iceland         30900
+Austria         30000
+Canada          29800
+Ireland         29600
+Belgium         29100
+Australia       29000
+Hong Kong       28800
+Aruba           28000
+France          27600
+Germany         27600
+Finland         27400
+Faroe Islands   22000
+Isle of Man     21000
+Guam            21000
+Greece          20000
+Greenland       20000
+Guernsey        20000
+
+... 80 more observations (showing 20 of 100)
+
+
+Based on the above output, except for USA at rank 3, 9 of the 10 countries having the highest GDP are small-sized countries in Europe,with Luxembourg ranked no.1.
+These top 10 highest-GDP countries have the minimum GDP value of 30000(USD)per capita.
+                        Research Question: Is there a correlation between GDP and net_migration?                        
+
+                    The CORR Procedure
+                     2 Variables:    Net_Migration   GDP
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Net_Migration        99     -0.06202      5.32033       -6.14000  -20.71000     23.06000
+GDP                 100  10117.00000  10062.79330  1011700.00000  500.00000  36000.00000
+   Pearson Correlation Coefficients, N = 99
+          Prob > |r| under H0: Rho=0
+          net_migration       GDP
+--------  --------  --------
+net_migration   1.00000   0.33960
+              .       0.0006
+GDP        0.33960   1.00000
+            0.0006      .
+   Spearman Correlation Coefficients, N = 99
+          net_migration       GDP
+--------  --------  --------
+net_migration   1.00000   0.43465
+GDP        0.43465   1.00000
+                                        Research Question: literacy percentages                                         
+
+                                                  The MEANS Procedure
+
+ Variable        Minimum   Lower Quartile         Median   Upper Quartile         Maximum
+ ----------------------------------------------------------------------------------------
+ Literacy     26.6000000       66.7000000     90.9000000       98.0000000     100.0000000
+ ----------------------------------------------------------------------------------------
+
+                                        Research Question: literacy percentages                                         
+
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+Literacy    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+100                 4      4.30            4         4.30
+26.6                1      1.08            5         5.38
+35.9                1      1.08            6         6.45
+36                  1      1.08            7         7.53
+40.1                1      1.08            8         8.60
+40.4                1      1.08            9         9.68
+40.9                1      1.08           10        10.75
+42                  1      1.08           11        11.83
+42.2                1      1.08           12        12.90
+42.4                1      1.08           13        13.98
+42.7                1      1.08           14        15.05
+43.1                1      1.08           15        16.13
+47.5                1      1.08           16        17.20
+50.9                1      1.08           17        18.28
+51                  1      1.08           18        19.35
+51.6                1      1.08           19        20.43
+52.9                1      1.08           20        21.51
+56.5                1      1.08           21        22.58
+57.7                1      1.08           22        23.66
+58.6                2      2.15           24        25.81
+59.5                1      1.08           25        26.88
+63.2                1      1.08           26        27.96
+65.5                1      1.08           27        29.03
+67.9                1      1.08           28        30.11
+69.4                1      1.08           29        31.18
+70                  1      1.08           30        32.26
+70.6                1      1.08           31        33.33
+74.8                1      1.08           32        34.41
+76.2                1      1.08           33        35.48
+76.6                1      1.08           34        36.56
+79                  1      1.08           35        37.63
+79.4                1      1.08           36        38.71
+79.8                1      1.08           37        39.78
+80.2                1      1.08           38        40.86
+83                  1      1.08           39        41.94
+83.8                1      1.08           40        43.01
+84.7                1      1.08           41        44.09
+85.3                1      1.08           42        45.16
+85.7                1      1.08           43        46.24
+86.4                1      1.08           44        47.31
+86.5                1      1.08           45        48.39
+87.2                1      1.08           46        49.46
+87.9                1      1.08           47        50.54
+89                  1      1.08           48        51.61
+89.1                1      1.08           49        52.69
+90                  1      1.08           50        53.76
+90.9                1      1.08           51        54.84
+92.5                2      2.15           53        56.99
+93.5                1      1.08           54        58.06
+93.7                1      1.08           55        59.14
+93.9                1      1.08           56        60.22
+94                  1      1.08           57        61.29
+94.1                1      1.08           58        62.37
+95                  2      2.15           60        64.52
+95.6                1      1.08           61        65.59
+96                  1      1.08           62        66.67
+96.2                1      1.08           63        67.74
+97                  5      5.38           68        73.12
+97.1                1      1.08           69        74.19
+97.4                1      1.08           70        75.27
+97.5                1      1.08           71        76.34
+97.6                1      1.08           72        77.42
+97.8                1      1.08           73        78.49
+98                  7      7.53           80        86.02
+98.5                1      1.08           81        87.10
+98.6                2      2.15           83        89.25
+98.8                1      1.08           84        90.32
+99                  4      4.30           88        94.62
+99.4                1      1.08           89        95.70
+99.6                1      1.08           90        96.77
+99.8                1      1.08           91        97.85
+99.9                2      2.15           93       100.00

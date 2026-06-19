@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_data_preparation",
+  "source_file": "STAT660-01_f18-team-3_project1_data_preparation.sas",
+  "source_blob_sha": "76dc749c4c7bc857c80c87855d17c2bc09a33f34",
+  "source_commit": "7ab8ff942afc26c7073b7a262ccfa7fd162b8ad9",
+  "tier": "real_data",
+  "notes": "PROC FORMAT bins + DATA-step inline DATALINES (substituted for the over-the-wire PROC HTTP/IMPORT of COTW-edited.csv, first 100 rows, 7 analysis columns) + PROC SORT NODUPKEY + retain/keep DATA step + PROC MEANS CLASS/OUTPUT building the analytic and per-country mean datasets."
+}
